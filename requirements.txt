@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+jinja2
+python-dotenv
+langchain-google-genai
+langgraph
+tavily-python

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX.AI | Your Premium AI Personal Trainer & Diet Coach</title>
+    <meta name="description" content="Get real-time posture feedback, 2.7s meal plans, and smartwatch-synced workouts. APEX.AI is the premium personal trainer in your pocket, built for real results.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+    <!-- Soft Ambient Background Gradients -->
+    <div class="bg-gradient-top"></div>
+    <div class="bg-gradient-bottom"></div>
+    <div class="bg-pattern-grid"></div>
+
+    <main>
+      <section id="simulator" class="simulator-section">
+        <div class="container">
+          <div class="simulator-layout">
+            <!-- Simulator Sidebar (Interactive Controls) -->
+            <div class="sim-sidebar">
+                <h3 class="sidebar-heading">SPECIALIST CHANNELS</h3>
+                <div class="preset-buttons">
+                    <button class="btn-preset active" data-preset="form-check">
+                      <span class="preset-tag bg-coral-light">Somolog (Dr. Julian)</span>
+                      <span class="preset-label">Analisa & Konsultasi kondisi tidur</span>
+                    </button>
+                </div>
+                <div class="sidebar-info-card">
+                    <div class="info-header">
+                        <span class="active-dot-coral"></span>
+                        SUPPORT ENGINE ACTIVE
+                    </div>
+                    <p>APEX Chat simulates having a certified professional fitness trainer  in your pocket, responding to your body's demands in seconds.</p>
+                </div>
+            </div>
+
+            <!-- Simulator Chat Console -->
+            <div class="sim-terminal">
+                <div class="terminal-bar">
+                    <div class="terminal-title">
+                      APEX ACTIVE CHAT
+                    </div>
+
+                    <div class="terminal-controls">
+                      <span class="terminal-ping" id="apiStatusPing">SIMULATED AI</span>
+                    </div>
+                </div>
+
+                <!-- Chat Area -->
+                <div class="terminal-chat-area" id="chatArea">
+                  <!-- Messages will be injected by app.js -->
+                </div>
+
+                <!-- Input Bar -->
+                <form class="terminal-input-bar" id="chatForm">
+                    <input type="text" id="userInput" placeholder="Ask APEX about recipes, workout routines, or recovery..." autocomplete="off">
+                    <button type="submit" class="btn-send" aria-label="Send message">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"/>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- Scripts -->
+    <script src="../static/app.js"></script>
+</body>
+</html>
